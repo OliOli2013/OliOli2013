@@ -14,6 +14,8 @@ Rozwijam autorskie wtyczki i listy kanałów dla **Enigma2**. Na **AIO TunerHub*
 | [IPTV Dream](https://github.com/OliOli2013/IPTV-Dream-Plugin) | Odtwarzanie IPTV na tunerze Enigma2 | [Informacje i instalacja](https://github.com/OliOli2013/IPTV-Dream-Plugin#readme) |
 | [E2 Doctor](https://github.com/OliOli2013/E2-Doctor-Plugin) | Diagnostyka tunera Enigma2 | [Informacje i instalacja](https://github.com/OliOli2013/E2-Doctor-Plugin#readme) |
 
+[Wszystkie repozytoria AIO Team](https://github.com/OliOli2013?tab=repositories) · [Pełny katalog projektów i pobrania](https://aio-iptv-projekt.pages.dev/projects-aio)
+
 ### English
 
 I build Enigma2 plugins and satellite channel lists. Start with **AIO Panel** to manage plugins and channel lists, **Simple IPTV EPG** to add TV listings and channel logos to IPTV bouquets, or **E2 Doctor** to diagnose receiver issues. See the table above for releases and installation notes.
