@@ -9,18 +9,18 @@ Rozwijam autorskie wtyczki i listy kanałów dla **Enigma2**. Na **AIO TunerHub*
 | Projekt i kod | Wersja i pobieranie | Data | Zastosowanie |
 | --- | --- | --- | --- |
 | [AIO Napisy PL](https://github.com/OliOli2013/AIO-Napisy-PL) | [2.0.0](https://aio-iptv-projekt.pages.dev/plugin-aio-napisy-pl) | 17.12.2026 | Lokalne tłumaczenie napisów i mowy na polski z użyciem komputera w sieci domowej |
-| [AIO Panel](https://github.com/OliOli2013/PanelAIO-Plugin) | [18.2.4](https://aio-iptv-projekt.pages.dev/plugin-aio-panel) | 13.12.2026 | Instalacja dodatków, skórek i list z pilota |
+| [AIO Panel](https://github.com/OliOli2013/PanelAIO-Plugin) | [18.2.5](https://aio-iptv-projekt.pages.dev/plugin-aio-panel) | 23.12.2026 | Instalacja dodatków, skórek i list z pilota |
 | [AIOHD NEXT](https://github.com/OliOli2013/AIOHD-NEXT-Skin) | [5.0.0-r0](https://aio-iptv-projekt.pages.dev/skin-aiohd-next) | 11.12.2026 | Skórka Full HD dla OpenATV |
-| [Simple IPTV EPG](https://github.com/OliOli2013/SimpleIPTV_EPG) | [4.0.3-r1](https://aio-iptv-projekt.pages.dev/plugin-simple-iptv-epg) | 14.12.2026 | Przewodnik TV i picony dla list IPTV |
+| [Simple IPTV EPG](https://github.com/OliOli2013/SimpleIPTV_EPG) | [4.0.4-r1](https://aio-iptv-projekt.pages.dev/plugin-simple-iptv-epg) | 23.12.2026 | Przewodnik TV i picony dla list IPTV |
 | [MyUpdater](https://github.com/OliOli2013/MyUpdater-Plugin) | [5.3](https://aio-iptv-projekt.pages.dev/plugin-myupdater) | 17.12.2026 | Aktualizacja list kanałów z kilku źródeł |
 | [E2 Doctor](https://github.com/OliOli2013/E2-Doctor-Plugin) | [3.1.1](https://aio-iptv-projekt.pages.dev/plugin-e2-doctor) | 17.12.2026 | Diagnostyka odbiornika i naprawa indeksów nagrań |
 | [NeoRadio](https://github.com/OliOli2013/NeoRadio) | [3.3.1](https://aio-iptv-projekt.pages.dev/plugin-neoradio) | 19.12.2026 | Radio internetowe, zmiana głośności o jeden poziom i wyszukiwanie po kilku słowach |
 | [Picon Updater](https://github.com/OliOli2013/PiconUpdater) | [2.0.2](https://aio-iptv-projekt.pages.dev/plugin-picon-updater) | 13.12.2026 | Pobieranie i wymiana logotypów kanałów |
-| [PP Channel Sync](https://github.com/OliOli2013/PPChannelSync-Plugin) | [2.1.2](https://aio-iptv-projekt.pages.dev/plugin-pp-channel-sync) | 13.12.2026 | Sprawdzanie parametrów kanałów satelitarnych i korekta bukietów |
-| [IPTV Dream](https://github.com/OliOli2013/IPTV-Dream-Plugin) | [9.0.0](https://aio-iptv-projekt.pages.dev/plugin-iptv-dream) | 22.11.2026 | Odtwarzanie IPTV, archiwum i VOD |
+| [PP Channel Sync](https://github.com/OliOli2013/PPChannelSync-Plugin) | [2.1.3](https://aio-iptv-projekt.pages.dev/plugin-pp-channel-sync) | 23.12.2026 | Sprawdzanie parametrów kanałów satelitarnych i korekta bukietów |
+| [IPTV Dream](https://github.com/OliOli2013/IPTV-Dream-Plugin) | [9.0.1](https://aio-iptv-projekt.pages.dev/plugin-iptv-dream) | 23.12.2026 | Odtwarzanie IPTV, archiwum i VOD |
 | [OpenCamView](https://github.com/OliOli2013/OpenCamView-Plugin) | [2.0.3](https://aio-iptv-projekt.pages.dev/plugin-opencamview) | 01.11.2026 | Podgląd kamer IP na telewizorze |
 
-**AIOHD NEXT** ma też [wersję testową 5.1.0-r0](https://github.com/OliOli2013/AIOHD-NEXT-Skin/releases/tag/5.1.0-r0). W tabeli podano wersję stabilną. AIO Napisy PL 2.0.0 pobierz z [karty projektu](https://aio-iptv-projekt.pages.dev/plugin-aio-napisy-pl). Instalator w AIO Panel 18.2.4 wskazuje jeszcze wersję 1.0.0.
+**AIOHD NEXT** ma też [wersję testową 5.1.0-r0](https://github.com/OliOli2013/AIOHD-NEXT-Skin/releases/tag/5.1.0-r0). W tabeli podano wersję stabilną. AIO Napisy PL 2.0.0 pobierz z [karty projektu](https://aio-iptv-projekt.pages.dev/plugin-aio-napisy-pl). Instalator w AIO Panel 18.2.5 wskazuje jeszcze wersję 1.0.0.
 
 ## Listy AIO Team
 
