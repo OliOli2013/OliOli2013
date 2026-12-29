@@ -1,0 +1,57 @@
+{
+  "aio-napisy-pl": {
+    "version": "2.0.0",
+    "summary": "Lokalne tłumaczenie napisów i mowy na polski z użyciem komputera w sieci domowej.",
+    "digest": "1512592d5f117376"
+  },
+  "aio-panel": {
+    "version": "18.3.0",
+    "summary": "Instalacja dodatków i list z pilota. Wybór dodatkowych bukietów IPTV według kraju lub tematu.",
+    "digest": "f9638c8e263d120b"
+  },
+  "aiohd-next": {
+    "version": "5.0.0-r0",
+    "summary": "Meridian, stabilna skórka Full HD dla OpenATV z Pythonem 3.",
+    "digest": "6bc31ff5d5de45a3"
+  },
+  "iptv-dream": {
+    "version": "9.1.0",
+    "summary": "Telewizja światowa, eksport wybranych kanałów do osobnego bukietu, archiwum i VOD.",
+    "digest": "5b630a92a078c149"
+  },
+  "pp-channel-sync": {
+    "version": "2.2.0",
+    "summary": "Korekta parametrów kanałów satelitarnych oraz raport zmian nazw i możliwych następców stacji.",
+    "digest": "d7aeb6648df707f3"
+  },
+  "e2-doctor": {
+    "version": "3.1.1",
+    "summary": "Diagnostyka odbiornika, kopie bukietów i naprawa indeksów nagrań.",
+    "digest": "997fa91dd144436b"
+  },
+  "myupdater": {
+    "version": "5.4",
+    "summary": "Dodawanie i odświeżanie pojedynczych bukietów IPTV wspólnych z AIO Panelem.",
+    "digest": "dabc9962b4eb7b8d"
+  },
+  "picon-updater": {
+    "version": "2.1.0",
+    "summary": "Podgląd i wymiana wybranych logo stacji, uzupełnianie braków i kopia poprzednich piconów.",
+    "digest": "3d000de3b356864c"
+  },
+  "neoradio": {
+    "version": "3.3.1",
+    "summary": "Radio internetowe, wyszukiwanie po kilku słowach i regulacja głośności co jeden poziom.",
+    "digest": "9330cfdb441cab39"
+  },
+  "opencamview": {
+    "version": "2.0.3",
+    "summary": "Podgląd kamer IP na ekranie telewizora.",
+    "digest": "bf864e448ce88778"
+  },
+  "simple-iptv-epg": {
+    "version": "4.1.0-r1",
+    "summary": "Program TV dla IPTV, raport braków EPG i piconów oraz obsługa własnej ramówki XMLTV.",
+    "digest": "e7055a6fb63532df"
+  }
+}

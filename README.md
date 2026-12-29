@@ -6,6 +6,8 @@ Tworzę wtyczki i listy kanałów dla **Enigma2**. W **AIO TunerHub** znajdziesz
 
 ## Wydania Enigma2
 
+<!-- aio:releases:start -->
+
 | Projekt i kod | Wersja i pobieranie | Data wydania | Zastosowanie |
 | --- | --- | --- | --- |
 | [AIO Panel](https://github.com/OliOli2013/PanelAIO-Plugin) | [18.3.0](https://aio-iptv-projekt.pages.dev/plugin-aio-panel) | 29.12.2026 | Instalacja dodatków i list z pilota. Wybór dodatkowych bukietów IPTV według kraju lub tematu. |
@@ -24,6 +26,8 @@ Tworzę wtyczki i listy kanałów dla **Enigma2**. W **AIO TunerHub** znajdziesz
 
 **AIO Napisy PL** z silnikiem AIO Local pobierzesz z [karty wersji 2.0.0](https://aio-iptv-projekt.pages.dev/plugin-aio-napisy-pl). Instalator w AIO Panelu 18.3.0 nadal oferuje wersję 1.0.0.
 
+<!-- aio:releases:end -->
+
 ## Wspólna baza kanałów AIO
 
 W AIO Panelu i MyUpdaterze możesz dodać cały bukiet IPTV. W IPTV Dream otwórz **Telewizję światową**, żeby wybrać pojedyncze kanały. Simple IPTV EPG i PiconUpdater korzystają z identyfikatorów zapisanych przy bukiecie. PP Channel Sync porównuje nazwy stacji satelitarnych w osobnym raporcie.
@@ -32,9 +36,13 @@ W AIO Panelu i MyUpdaterze możesz dodać cały bukiet IPTV. W IPTV Dream otwór
 
 ### Ekrany z tunera
 
+<!-- aio:gallery:start -->
+
 | PiconUpdater | Simple IPTV EPG | IPTV Dream |
 | :---: | :---: | :---: |
-| [![PiconUpdater 2.1.0](https://raw.githubusercontent.com/OliOli2013/PiconUpdater/main/docs/screenshots/picon-updater-2.1.0.webp)](https://aio-iptv-projekt.pages.dev/plugin-picon-updater) | [![Simple IPTV EPG 4.1.0-r1](https://raw.githubusercontent.com/OliOli2013/SimpleIPTV_EPG/main/docs/screenshots/simple-iptv-epg-4.1.0-r1.webp)](https://aio-iptv-projekt.pages.dev/plugin-simple-iptv-epg) | [![IPTV Dream 9.1.0](https://raw.githubusercontent.com/OliOli2013/IPTV-Dream-Plugin/main/docs/screenshots/iptv-dream-9.1.0.webp)](https://aio-iptv-projekt.pages.dev/plugin-iptv-dream) |
+| [![PiconUpdater na tunerze](https://raw.githubusercontent.com/OliOli2013/aio-iptv-projekt/main/assets/img/releases/picon-updater-2.1.0.webp)](https://aio-iptv-projekt.pages.dev/plugin-picon-updater) | [![Simple IPTV EPG na tunerze](https://raw.githubusercontent.com/OliOli2013/aio-iptv-projekt/main/assets/img/releases/simple-iptv-epg-4.1.0-r1.webp)](https://aio-iptv-projekt.pages.dev/plugin-simple-iptv-epg) | [![IPTV Dream na tunerze](https://raw.githubusercontent.com/OliOli2013/aio-iptv-projekt/main/assets/img/releases/iptv-dream-9.1.0.webp)](https://aio-iptv-projekt.pages.dev/plugin-iptv-dream) |
+
+<!-- aio:gallery:end -->
 
 ## Listy AIO Team
 
@@ -46,7 +54,11 @@ Wybierz układ dla swojej anteny. Dostępne są trzy warianty.
 - Hot Bird 13°E i Astra 19,2°E
 - Hot Bird 13°E, Astra 19,2°E, Eutelsat 16°E i Astra 23,5°E
 
+<!-- aio:tvp:start -->
+
 W każdym wariancie pierwszy bukiet IPTV to **AIO-IPTV TVP**. Zawiera 42 pozycje, w tym 16 regionów TVP3. Do odbioru potrzebujesz [AIO TVP Live 1.1.0](https://aio-iptv-projekt.pages.dev/plugin-aio-tvp-live) z 18.12.2026. Pobieranie tej wtyczki jest dostępne tylko dla VIP. Przed wymianą listy wykonaj kopię swoich bukietów.
+
+<!-- aio:tvp:end -->
 
 [Wszystkie repozytoria AIO Team](https://github.com/OliOli2013?tab=repositories) · [Katalog projektów i pobrania](https://aio-iptv-projekt.pages.dev/projects-aio)
 

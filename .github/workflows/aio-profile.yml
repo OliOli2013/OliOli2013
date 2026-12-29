@@ -1,0 +1,48 @@
+name: AIO • synchronizacja profilu GitHub
+'on':
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/aio-profile.yml'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'README.md'
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: aio-profile-main
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'OliOli2013/OliOli2013' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Testy aktualizacji, powtórzeń i ochrony treści ręcznej
+        run: python3 -B -m unittest discover -s tests -v
+      - name: Pobierz spójne dane AIO TunerHub i odśwież trzy sekcje profilu
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/sync_profile.py
+      - name: Zapisz tylko zmieniony profil
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md; then
+            echo "Profil jest aktualny."
+            exit 0
+          fi
+          git diff --check -- README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md
+          git commit -m "Odśwież wydania Enigma2 na podstawie katalogu AIO TunerHub" -- README.md
+          git push origin HEAD:main
